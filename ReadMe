@@ -1,0 +1,7 @@
+# LangGraph Daily Planner
+"""
+A Python-based interactive daily task planner built with **LangGraph** and **Google Gemini AI**.  
+It lets users input tasks, add details like priority and duration, and generates a structured daily plan.  
+The project demonstrates state-based AI workflows, graph nodes, and memory checkpoints.  
+Perfect for experimenting with AI-powered task automation in Python.
+"""
